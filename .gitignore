@@ -1,0 +1,14 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+.Rproj.user/
+*.Rproj
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# misc
+*.log
