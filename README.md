@@ -50,7 +50,7 @@ The app requires the following files and database:
 - `network.txt` → supplementary network data.  
 - `www/` → static resources (CSS/JS, e.g. `darkly.css` theme).  
 
-⚠️ The app connects to a **local MySQL instance**. Make sure to import the database and update connection credentials in `app.R` if needed:
+IMPORTANT: The app connects to a **local MySQL instance**. Make sure to import the database and update connection credentials in `app.R` if needed:
 
 ```r
 conn1 <- dbConnect(
